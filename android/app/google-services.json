@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "193103580297",
+    "project_id": "gaybi-2e245",
+    "storage_bucket": "gaybi-2e245.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193103580297:android:1a02dcc9d9204a1b4c4a58",
+        "android_client_info": {
+          "package_name": "com.example.gaybi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "193103580297-7ig6terl53j4hn6vpmpb8j19nbmc6qe0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gaybi",
+            "certificate_hash": "935b51a53a4078a71d92be0ecbc4bd628fedf6bd"
+          }
+        },
+        {
+          "client_id": "193103580297-ecj60o0skodsef41l2fov5mb1qqafqv8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5dqLYa6hhuumKniDCZC93oTzaI2KSj3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "193103580297-ecj60o0skodsef41l2fov5mb1qqafqv8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "193103580297-8g4ar4qd6l3fg621bt79g5231tofkvmd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.gaybi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
